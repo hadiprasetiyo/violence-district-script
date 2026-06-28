@@ -2,12 +2,13 @@
 
 # Violence District Script
 
-Advanced multi-feature script for **Roblox Violence District** built with a modern Fluent UI.
+Advanced multi-feature Lua script for **Roblox Violence District** featuring a modern Fluent UI, ESP, Auto Parry, Auto Perfect Generator, and Crosshair customization.
 
 ![Lua](https://img.shields.io/badge/Language-Lua-2C2D72?style=for-the-badge&logo=lua)
 ![Roblox](https://img.shields.io/badge/Platform-Roblox-E2231A?style=for-the-badge&logo=roblox)
 ![Status](https://img.shields.io/badge/Status-Active-22C55E?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-v1.0-blue?style=for-the-badge)
+![License](https://img.shields.io/github/license/hadiprasetiyo/violence-district-script?style=for-the-badge)
 
 </div>
 
@@ -15,208 +16,160 @@ Advanced multi-feature script for **Roblox Violence District** built with a mode
 
 ## 📖 About
 
-Violence District Script is a feature-rich Lua script designed for **Roblox Violence District**.
+Violence District Script is a Lua-based utility script developed for **Roblox Violence District**.
 
-The project focuses on providing a clean interface, optimized performance, and a modular architecture that makes every feature easy to configure.
-
----
-
-# ✨ Features
-
-## 👁 ESP
-
-- ✅ Killer ESP
-- ✅ Survivor ESP
-- ✅ Spectator ESP
-- ✅ Generator ESP
-- ✅ Generator Progress
-- ✅ Distance Indicator
-- ✅ Player Name Display
-- ✅ Highlight (Chams)
+The project focuses on providing useful gameplay automation through a clean and configurable Fluent UI while maintaining a modular and maintainable codebase.
 
 ---
 
-## ⚔ Combat
+## ✨ Features
 
-- ✅ Auto Parry
-- ✅ Auto Equip Parrying Dagger
-- ✅ Adjustable Parry Range
-- ✅ Adjustable Cooldown
-- ✅ Manual Parry
+### 👁 ESP
 
----
+- Killer ESP
+- Survivor ESP
+- Spectator ESP
+- Generator ESP
+- Generator Progress Indicator
+- Distance Indicator
+- Player Name Display
+- Highlight (Chams)
 
-## ⚙ Generator
+### ⚔ Combat
 
-- ✅ Auto Perfect Generator
-- ✅ Humanized Delay
-- ✅ Dual-Layer Success Detection
-- ✅ Automatic Skill Check
-- ✅ King's Scourge Support
+- Auto Parry
+- Auto Equip Parrying Dagger
+- Adjustable Parry Range
+- Adjustable Parry Cooldown
+- Manual Parry
 
----
+### ⚙ Generator
 
-## 🎯 Crosshair
+- Auto Perfect Generator
+- Humanized Delay
+- Dual-Layer Success Detection
+- Automatic Skill Check
+- King's Scourge Support
 
-- ✅ Enable / Disable
-- ✅ Custom Color
-- ✅ Adjustable Size
-- ✅ Adjustable Gap
-- ✅ Adjustable Thickness
+### 🎯 Crosshair
 
----
+- Enable / Disable
+- Custom Color
+- Adjustable Size
+- Adjustable Gap
+- Adjustable Thickness
 
-## 🖥 User Interface
+### 🖥 User Interface
 
-- ✅ Modern Fluent UI
-- ✅ Acrylic Effect
-- ✅ Dark Theme
-- ✅ RightShift Toggle
-- ✅ Live Configuration
+- Fluent UI
+- Dark Theme
+- Acrylic Effect
+- Live Configuration
+- RightShift Toggle
 
----
+### 🚀 Performance
 
-## 🚀 Performance
-
-- ✅ Cleanup System
-- ✅ Connection Management
-- ✅ Auto Refresh ESP
-- ✅ Low Resource Usage
-- ✅ Duplicate Script Prevention
-
----
-
-# 📷 Preview
-
-### Main Menu
-
-<p align="center">
-<img src="./assets/menu.png" width="900">
-</p>
+- Automatic Cleanup System
+- Connection Management
+- Auto Refresh ESP
+- Duplicate Script Prevention
+- Lightweight Runtime
 
 ---
 
-### ESP
-
-<p align="center">
-<img src="./assets/esp.png" width="900">
-</p>
-
----
-
-### Crosshair
-
-<p align="center">
-<img src="./assets/crosshair.png" width="900">
-</p>
-
----
-
-# ⌨ Controls
+## ⌨ Controls
 
 | Key | Action |
 |------|--------|
-| RightShift | Toggle Menu |
+| `RightShift` | Toggle UI |
 
 ---
 
-# ⚙ Configuration
+## ⚙ Configuration
 
-Every feature can be configured directly from the Fluent UI.
+All available features can be configured directly through the Fluent UI.
 
-Examples include:
+Available options include:
 
-- Enable or disable ESP
+- Toggle ESP modules
+- Toggle Auto Parry
 - Adjust Parry Range
-- Configure Parry Cooldown
-- Enable Auto Generator
-- Set Humanized Delay
+- Adjust Parry Cooldown
+- Toggle Auto Perfect Generator
+- Configure Generator Delay
 - Customize Crosshair
-- Change Crosshair Color
 - Refresh ESP
 
 ---
 
-# 📂 Project Structure
+## 📁 Project Structure
 
-```
-Violence-District-Script
+```text
+violence-district-script/
 │
-├── assets
-│   ├── banner.png
-│   ├── menu.png
-│   ├── esp.png
-│   └── crosshair.png
-│
-├── src
-│   └── main.lua
-│
+├── cure_violence_district_script.lua
 ├── README.md
-└── LICENSE
+├── LICENSE
+└── .gitignore
 ```
 
 ---
 
-# 🚀 Installation
+## 🚀 Installation
 
 1. Open your preferred Roblox executor.
 2. Launch **Violence District**.
-3. Execute the script.
-4. Press **RightShift** to open the menu.
+3. Execute `cure_violence_district_script.lua`.
+4. Press `RightShift` to open the Fluent UI.
 
 ---
 
-# 🛠 Built With
+## 🛠 Built With
 
 - Lua
 - Roblox API
-- Fluent UI Library
+- Fluent UI
 
 ---
 
-# 📈 Roadmap
+## 📌 Current Features
 
-- [x] ESP System
-- [x] Auto Parry
-- [x] Auto Perfect Generator
-- [x] Crosshair
-- [x] Cleanup System
-- [ ] Silent Aim
-- [ ] Config Save / Load
-- [ ] Theme Manager
-- [ ] Auto Update
+- ✅ ESP System
+- ✅ Auto Parry
+- ✅ Auto Perfect Generator
+- ✅ Crosshair Customization
+- ✅ Cleanup System
+- ✅ Fluent UI
 
 ---
 
-# ⚠ Disclaimer
+## ⚠ Disclaimer
 
-This project is intended for **educational and research purposes only**.
+This repository is intended for **educational and research purposes only**.
 
-The author is not responsible for any misuse, account restrictions, or consequences resulting from the use of this software.
+The author is not responsible for any misuse, account restrictions, account suspensions, or any consequences resulting from the use of this software.
 
-Use at your own risk.
+Use this project at your own risk.
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Hadi Prasetiyo**
 
-GitHub
-
-https://github.com/hadiprasetiyo
+- GitHub: https://github.com/hadiprasetiyo
 
 ---
 
-# ⭐ Support
+## ⭐ Support
 
-If you like this project, consider giving it a **⭐ Star** on GitHub.
+If you find this project useful, consider giving the repository a **Star**.
 
-It helps the project grow and motivates future development.
+Your support helps encourage future improvements and maintenance.
 
 ---
 
-# 📄 License
+## 📄 License
 
 This project is licensed under the **MIT License**.
 
